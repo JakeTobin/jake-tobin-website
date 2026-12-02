@@ -102,19 +102,6 @@
       if (h > 30) [0.44, 0.36].forEach((f, i) => stroke(g, x, y + 8 + bars.length * 7 + i * 5, w * f));
       box(g, x + w * 0.62, y - 12, w * 0.38, h + 14);
     },
-    work(g, x, y, w, h) {
-      const rows = Math.min(3, Math.floor(h / 11));
-      if (rows < 1) return;
-      const rowHeight = h / rows;
-      for (let i = 0; i < rows; i++) {
-        const top = y + i * rowHeight + 2;
-        make('circle', { class: 's-mid d', pathLength: 1, cx: snap(x + 3), cy: snap(top + 3), r: 3 }, g);
-        stroke(g, x + 12, top + 3, w * 0.26, 's-thick');
-        if (rowHeight > 16) stroke(g, x + 12, top + 11, w * 0.44);
-        if (rowHeight > 24) stroke(g, x + 12, top + 16, w * 0.36);
-        box(g, x + w * 0.7, top, w * 0.3, Math.max(6, Math.min(rowHeight - 8, 30)));
-      }
-    },
     experience(g, x, y, w, h) {
       const rows = Math.max(0, Math.min(9, Math.floor(h / 8)));
       for (let i = 0; i < rows; i++) {
