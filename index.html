@@ -1,68 +1,295 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0"/>
-  <title>Jake Tobin</title>
-  <meta name="google-site-verification" content="nwcGvYfk2g_ONBBQoYonqQJ9wQz4x3YH_shWD_oHj4o" />
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-  <link href="css/materialize.css" type="text/css" rel="stylesheet" media="screen,projection"/>
-  <link href="css/style.css" type="text/css" rel="stylesheet" media="screen,projection"/>
-  <script src="https://use.fontawesome.com/3ee5663b5b.js"></script>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-60381525-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-60381525-1');
-</script>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jake Tobin · Software Engineer</title>
+  <meta name="description" content="Jake Tobin is a software engineer on Forma at Squarespace. He builds the harnesses, guidance, and web app framework that let AI agents build websites.">
+  <meta name="google-site-verification" content="nwcGvYfk2g_ONBBQoYonqQJ9wQz4x3YH_shWD_oHj4o">
+  <meta property="og:title" content="Jake Tobin · Software Engineer">
+  <meta property="og:description" content="I build the systems that let AI agents build websites: harnesses, guidance, and the web app framework behind Forma at Squarespace.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tobin.io/">
+  <meta name="theme-color" content="#eef2f6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b3260" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    // Apply a saved theme before first paint. With no saved choice the CSS follows the system setting.
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script src="js/site.js" defer></script>
 </head>
 <body>
-  <nav class="light-blue lighten-1" role="navigation">
-    <div class="nav-wrapper container"><a id="logo-container" href="#" class="brand-logo"></a>
-    </div>
-  </nav>
-  <div class="section no-pad-bot" id="index-banner">
-    <div class="container">
-      <br><br>
-      <h1 class="header center orange-text">Jake Tobin</h1>
-      <div class="row center">
-        <h5 class="header col s12 light">Software Engineer | Photographer | Cat Owner</h5>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="wordmark" href="#top">tobin.io</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch between light and dark">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg>
+    </button>
+  </header>
+
+  <main id="main">
+
+    <!-- ───────────── Intro ───────────── -->
+    <section class="hero wrap" id="top" data-map="Intro" data-kind="intro">
+      <div class="hero-copy">
+        <p class="eyebrow"><span data-note="Confirm the exact title to show here.">Software engineer</span> · Forma, Squarespace</p>
+        <h1><span class="name">Jake Tobin</span> builds the systems that let AI agents build websites.</h1>
+        <p class="lead" data-note="Check this description of Forma against the public wording.">I’m an engineer on the Forma team at Squarespace. I’ve built the harnesses and guidance behind our new agentic website builder, and the framework for web apps at Squarespace.</p>
+        <p class="actions">
+          <a class="btn" href="mailto:jake@tobin.io">jake@tobin.io <span aria-hidden="true">→</span></a>
+          <span data-note="This PDF is from June 2022 and has no Squarespace entry. Replace it before launch."><a href="files/JakeTobin.pdf">Résumé</a></span>
+          <a href="https://github.com/JakeTobin">GitHub</a>
+          <a href="https://www.linkedin.com/in/jaketobin">LinkedIn</a>
+        </p>
       </div>
-      <br><br>
 
-    </div>
-  </div>
-
-
-  <div class="container">
-    <div class="section">
-      <div class="row">
-        <div class="col s12 m4">
-          <div class="icon-block">
-            <h2 class="center light-blue-text"><a href="https://www.linkedin.com/in/jaketobin"><i class="fa fa-linkedin-square fa-2x"></i></a></h2>
-          </div>
+      <figure class="run" id="run" aria-labelledby="run-title">
+        <div class="run-head">
+          <span class="run-fig">Fig. 1</span>
+          <span class="run-title" id="run-title">This page, as an agent run</span>
+          <button class="run-replay" type="button" data-replay hidden>Replay</button>
         </div>
-        <div class="col s12 m4">
-          <div class="icon-block">
-            <h2 class="center light-blue-text"><a href="https://github.com/JakeTobin"><i class="fa fa-github-square fa-2x"></i></a></h2>
-          </div>
+
+        <div class="run-body">
+          <ol class="trace">
+            <li class="step"><span class="verb">brief</span><span class="arg">“A personal site for Jake Tobin.”</span></li>
+            <li class="loop">
+              <a class="key key-loop" href="#harness" aria-label="A, the harness. Jump to its description.">A</a>
+              <ol>
+                <li class="step"><span class="verb">plan</span><span class="arg"><span data-live="count">5</span> sections</span></li>
+                <li class="step"><span class="verb">read</span><span class="arg">guidance: voice, layout, access</span><a class="key" href="#guidance" aria-label="B, guidance. Jump to its description.">B</a></li>
+                <li class="step" data-builds><span class="verb">build</span><span class="arg" data-live="names">intro, work, experience, about, contact</span><a class="key" href="#framework" aria-label="C, the framework. Jump to its description.">C</a></li>
+                <li class="step"><span class="verb">check</span><span class="arg" data-live="checks">links, contrast, motion</span></li>
+              </ol>
+            </li>
+            <li class="step"><span class="verb">done</span><span class="arg" data-live="size">one page</span></li>
+          </ol>
+
+          <nav class="sheet" aria-label="Page map">
+            <ul class="sheet-fallback">
+              <li><a href="#top">Intro</a></li>
+              <li><a href="#work">Work</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
         </div>
-        <div class="col s12 m4">
-          <div class="icon-block">
-            <h2 class="center light-blue-text"><a href="files/JakeTobin.pdf"><i class="fa fa-file-text fa-2x"></i></a></h2>
+
+        <figcaption class="legend">
+          <a href="#harness"><span class="key">A</span> <span class="legend-text">Harness <span class="legend-sub">runs the loop</span></span></a>
+          <a href="#guidance"><span class="key">B</span> <span class="legend-text">Guidance <span class="legend-sub">what it reads</span></span></a>
+          <a href="#framework"><span class="key">C</span> <span class="legend-text">Framework <span class="legend-sub">what it builds with</span></span></a>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ───────────── Work ───────────── -->
+    <section class="sec wrap" id="work" data-map="Work" data-kind="work">
+      <p class="sec-label">Now</p>
+      <div class="sec-body">
+        <h2>Between the model and the page</h2>
+        <p class="intro" data-note="Add scale if you can share it: how long you’ve been on the team, how many people, how many sites or apps the agent has built. Also confirm the Forma link resolves.">
+          <a href="https://www.squarespace.com/forma">Forma</a> is Squarespace’s new builder for websites and apps. You describe what you want, and an agent builds it. I work on what sits in between: the parts that turn a capable model into finished, working pages.
+        </p>
+
+        <article class="item" id="harness">
+          <div class="item-copy">
+            <h3><span class="key">A</span>Agent harnesses</h3>
+            <p data-note="The definition is generic. Swap in one hard problem you solved: a failure mode, how you caught it, what you changed.">A harness is everything around the model: the loop it runs in, the tools it can call, and what it gets to see at each step. <span class="mine">I’ve built the harnesses Forma’s agent works in.</span></p>
           </div>
+          <figure class="detail" aria-label="Diagram: a model calls tools in a loop, and a check decides whether the work is done.">
+            <svg viewBox="0 0 280 150" aria-hidden="true">
+              <g class="d-stroke">
+                <rect x="14" y="20" width="84" height="40"/>
+                <rect x="182" y="20" width="84" height="40"/>
+                <rect x="14" y="98" width="84" height="34"/>
+                <path d="M98 32H176"/><path d="M170 28l6 4-6 4"/>
+                <path d="M182 48H104"/><path d="M110 44l-6 4 6 4"/>
+                <path d="M40 60V92"/><path d="M36 86l4 6 4-6"/>
+                <path class="d-dash" d="M72 98V66"/><path d="M68 72l4-6 4 6"/>
+                <path d="M98 115H176"/><path d="M170 111l6 4-6 4"/>
+                <circle cx="188" cy="115" r="5"/>
+              </g>
+              <g class="d-text">
+                <text x="56" y="44" text-anchor="middle">model</text>
+                <text x="224" y="44" text-anchor="middle">tools</text>
+                <text x="56" y="119" text-anchor="middle">check</text>
+                <text x="140" y="25" text-anchor="middle">call</text>
+                <text x="140" y="63" text-anchor="middle">result</text>
+                <text x="80" y="84">retry</text>
+                <text x="200" y="119">done</text>
+              </g>
+            </svg>
+            <figcaption>Detail A</figcaption>
+          </figure>
+        </article>
+
+        <article class="item" id="guidance">
+          <div class="item-copy">
+            <h3><span class="key">B</span>Guidance</h3>
+            <p data-note="A before and after would land well here: something the agent got wrong, and the guidance that fixed it. If you measure it with evals, say how.">A model that can write code still doesn’t know what makes a good website. Guidance is that knowledge, written so an agent can use it in the middle of a task. <span class="mine">I’ve built the guidance Forma’s agent works from.</span></p>
+          </div>
+          <figure class="detail" aria-label="Diagram: a written page with pencil marks is handed to the agent.">
+            <svg viewBox="0 0 280 150" aria-hidden="true">
+              <g class="d-stroke">
+                <path d="M30 12H122L140 30V138H30Z"/><path d="M122 12V30H140"/>
+                <path class="d-thick" d="M46 36H96"/>
+                <path d="M46 52H124M46 64H118M46 76H124M46 88H102M46 104H124M46 116H112"/>
+                <path d="M146 75H188"/><path d="M182 71l6 4-6 4"/>
+                <rect x="194" y="55" width="72" height="40"/>
+              </g>
+              <g class="d-pencil">
+                <path d="M46 68c9-3 15 3 24 0s15 3 24 0 15 3 24 0"/>
+                <path d="M40 100v20M37 100h6M37 120h6"/>
+                <ellipse cx="82" cy="88" rx="24" ry="7"/>
+              </g>
+              <g class="d-text">
+                <text x="230" y="79" text-anchor="middle">agent</text>
+              </g>
+            </svg>
+            <figcaption>Detail B</figcaption>
+          </figure>
+        </article>
+
+        <article class="item" id="framework">
+          <div class="item-copy">
+            <h3><span class="key">C</span>Web app framework</h3>
+            <p data-note="Needs detail: what the framework does, who builds on it, and how many apps run on it."><span class="mine">I also built the framework for web apps at Squarespace.</span> A framework decides what is easy and what is hard for whoever builds on it, whether that’s a person or an agent.</p>
+          </div>
+          <figure class="detail" aria-label="Diagram: separate components are assembled into one app.">
+            <svg viewBox="0 0 280 150" aria-hidden="true">
+              <g class="d-stroke">
+                <rect x="14" y="14" width="76" height="24"/>
+                <rect x="14" y="52" width="76" height="46"/><path d="M52 52V98M14 75H90"/>
+                <rect x="14" y="112" width="76" height="24"/>
+                <path d="M96 26H150M96 75H150M96 124H150"/>
+                <path d="M144 22l6 4-6 4M144 71l6 4-6 4M144 120l6 4-6 4"/>
+                <rect x="170" y="8" width="96" height="134"/>
+                <path d="M170 30H266"/>
+                <rect x="180" y="42" width="34" height="24"/><rect x="222" y="42" width="34" height="24"/>
+                <rect x="180" y="72" width="34" height="24"/><rect x="222" y="72" width="34" height="24"/>
+                <path d="M180 110H256M180 120H240"/><rect x="180" y="126" width="30" height="9"/>
+              </g>
+              <g class="d-text">
+                <text x="52" y="30" text-anchor="middle">header</text>
+                <text x="52" y="129" text-anchor="middle">form</text>
+                <text x="218" y="23" text-anchor="middle">app</text>
+              </g>
+            </svg>
+            <figcaption>Detail C</figcaption>
+          </figure>
+        </article>
       </div>
-    </div>
-    <br><br>
-  </div>
+    </section>
 
-  <script src="https://code.jquery.com/jquery-2.1.1.min.js"></script>
-  <script src="js/materialize.js"></script>
-  <script src="js/init.js"></script>
+    <!-- ───────────── Experience ───────────── -->
+    <section class="sec wrap" id="experience" data-map="Experience" data-kind="experience">
+      <p class="sec-label">Record</p>
+      <div class="sec-body">
+        <h2>Experience</h2>
+        <ol class="xp">
+          <li class="xp-now">
+            <span class="xp-when" data-note="Add the start date. Left as “Now” instead of guessing.">Now</span>
+            <span class="xp-who"><b>Squarespace</b><span>Software Engineer, Forma</span></span>
+            <span class="xp-what">The harnesses, guidance, and web app framework behind Forma, Squarespace’s agentic builder for websites and apps.</span>
+          </li>
+          <li>
+            <span class="xp-when">2021–22</span>
+            <span class="xp-who"><b>ItsaCheckmate</b><span>Lead Software Engineer</span></span>
+            <span class="xp-what">Led a team of three that built a new product, which reached <strong>$250k ARR</strong> in its first month. Redesigned customer onboarding, cutting it from <strong>a week to a day</strong>.</span>
+          </li>
+          <li>
+            <span class="xp-when">2020</span>
+            <span class="xp-who"><b>Vista Higher Learning</b><span>Senior Software Engineer</span></span>
+            <span class="xp-what">Built a rostering app that got schools’ students onboarded quickly, and a process that kept every project current on CVEs.</span>
+          </li>
+          <li>
+            <span class="xp-when">2020</span>
+            <span class="xp-who"><b>Toast</b><span>Software Engineer II</span></span>
+            <span class="xp-what">Built and launched the Google My Business integration with the online ordering team in <strong>one month</strong>.</span>
+          </li>
+          <li>
+            <span class="xp-when">2019–20</span>
+            <span class="xp-who"><b>Covalent Networks</b><span>Senior Software Engineer</span></span>
+            <span class="xp-what">Refactored a Rails monolith for a <strong>30%</strong> performance gain. Introduced a secure software lifecycle and a risk register.</span>
+          </li>
+          <li>
+            <span class="xp-when">2017–19</span>
+            <span class="xp-who"><b>CoverMyMeds</b><span>Software Engineer</span></span>
+            <span class="xp-what">Refactored client-side code for a <strong>95%</strong> performance improvement in the front-end app. Identified and prevented two potential security and privacy leaks.</span>
+          </li>
+          <li>
+            <span class="xp-when">2016–17</span>
+            <span class="xp-who"><b>Summit Racing Equipment</b><span>Software Developer</span></span>
+            <span class="xp-what">Built the pricing API that feeds prices to customers and internal systems.</span>
+          </li>
+          <li>
+            <span class="xp-when" data-note="The 2022 résumé lists this as 2015 to current. Confirm it is still open-ended.">2015–</span>
+            <span class="xp-who"><b>Olsträd Engineering</b><span>Lead Software Engineer</span></span>
+            <span class="xp-what">An internship that turned into side projects: a combustion-system quoting app built from scratch, and an iOS app for field service technicians, built by a team of three I managed.</span>
+          </li>
+          <li>
+            <span class="xp-when">2014</span>
+            <span class="xp-who"><b>Progressive</b><span>Software Developer Intern</span></span>
+            <span class="xp-what">Built an internal web app for testing insurance business logic.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-  </body>
+    <!-- ───────────── About ───────────── -->
+    <section class="sec wrap" id="about" data-map="About" data-kind="about">
+      <p class="sec-label">Background</p>
+      <div class="sec-body about">
+        <div class="about-copy">
+          <h2>I started in security</h2>
+          <p>I studied computer science at Kent State University, concentrating in information security, and published a paper on sharing personal information privately on wearable devices.</p>
+          <p>Security stayed part of the job. At CoverMyMeds and Covalent Networks I set up secure development lifecycles, and at Vista Higher Learning a process that kept every project current on CVEs.</p>
+          <p data-note="Placeholder from the old site’s tagline. A sentence in your own voice, or a few photographs, would do more here.">Outside work I take photographs and look after a cat.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.S. Computer Science, concentration in Information Security. Kent State University.</dd></div>
+          <div><dt>Published</dt><dd>“A Privacy-aware Platform for Sharing Personal Information on Wearable Devices.” EUSPN, 2016.</dd></div>
+          <div><dt>Elsewhere</dt><dd><a href="https://github.com/JakeTobin">GitHub</a>, <a href="https://www.linkedin.com/in/jaketobin">LinkedIn</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section class="sec wrap" id="contact" data-map="Contact" data-kind="contact">
+      <p class="sec-label">Contact</p>
+      <div class="sec-body">
+        <p class="contact-lead" data-note="Placeholder line. Rewrite in your own voice.">Email is the best way to reach me.</p>
+        <a class="contact-mail" href="mailto:jake@tobin.io">jake@tobin.io</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <dl class="titleblock">
+      <div class="tb-title"><dt>Title</dt><dd>Jake Tobin, personal site</dd></div>
+      <div><dt>Sheet</dt><dd>1 of 1</dd></div>
+      <div><dt>Rev.</dt><dd>2026.12</dd></div>
+      <div><dt>Viewport</dt><dd data-live="viewport">fits yours</dd></div>
+      <div class="tb-colophon"><dt>Colophon</dt><dd>Set in Newsreader and IBM Plex Mono. The two blues come from the cyanotype, the photographic print that gave blueprints their name.</dd></div>
+    </dl>
+  </footer>
+
+  <!-- MOCKUP ONLY: review notes. Remove this block and every data-note attribute before going live. -->
+  <aside class="notes" data-notes hidden aria-label="Mockup review notes">
+    <button class="notes-toggle" type="button" aria-expanded="false" data-notes-toggle>Mockup notes</button>
+    <ol class="notes-list" hidden></ol>
+  </aside>
+</body>
 </html>
